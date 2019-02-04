@@ -1,0 +1,2 @@
+As a group analyze the usability of your prototype. On a separate Wiki page, describe your sprint2 prototype according to [Nielsen's 5 quality components of usability](https://www.nngroup.com/articles/usability-101-introduction-to-usability/) (Links to an external site). For each of the quality components, describe how your prototype addresses that component. If a Nielsen quality component is not relevant to your prototype, specify why that component is not applicable to your prototype.
+
