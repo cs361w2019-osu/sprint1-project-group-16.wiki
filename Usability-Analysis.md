@@ -1,7 +1,9 @@
 #  Nielsen's 5 quality components of usability
-*     Learn ability: In our design all controls are available from the main screen.  
-      This means that the first time the user sees the game, they will be seeing all of it's functionality.  
-      Any specific action that is required is clearly labeled and placed in an intuitive location. 
+*     Learn ability: In our design all controls are available  
+      from the main screen. This means that the first time the  
+      user sees the game, they will be seeing all of it's functionality.  
+      Any specific action that is required is clearly labeled 
+      and placed in an intuitive location. 
 
  
 *     Efficiency: As stated above, the controls are all on the main screen of the game.  
