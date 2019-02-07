@@ -1,16 +1,18 @@
 #  Nielsen's 5 quality components of usability
-*     Learn ability: In our design all controls are available  
+
+*     Learnability: In our design all controls are available  
       from the main screen. This means that the first time the  
       user sees the game, they will be seeing all of it's functionality.  
       Any specific action that is required is clearly labeled 
       and placed in an intuitive location. 
 
  
-*     Efficiency: As stated above, the controls are all on the main screen of the game.  
-      Any one action does not require more than a single interaction from the user.
+*     Efficiency: As stated above, the controls are all on the main screen 
+      of the game. Any one action does not require more than a single interaction 
+      from the user.
 
-*     Memorability: Its a very simple interface, so I would like to assume that any user would remember  
-      how to play the game after spending a few minutes with it.
+*     Memorability: Its a very simple interface, so I would like to assume that 
+      any user would remember how to play the game after spending a few minutes with it.
 
 *     Errors: There a 2 errors that a user will encounter.
       1. Bad ship placement: This error can occur during the initial game setup phase. Anytime the user  
