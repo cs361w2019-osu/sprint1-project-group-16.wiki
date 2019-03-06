@@ -1,0 +1,1 @@
+As a player, I want to be able to place a ship type called a submarine, so that I can prevent my ship from being destroyed by standard methods.
