@@ -1,1 +1,3 @@
-As a player, I want to be able to place a ship type called a submarine, so that I can prevent my ship from being destroyed by standard methods.
+Card: As a player, I want to be able to place a ship type called a submarine, so that I can prevent my ship from being destroyed by standard methods.
+Conversation: Currently any ship can be taken out by shooting it, this new ship will be used to interact with the new space laser, an upgrade to the standard attack. The submarine can only be destroyed by the space laser upgrade, resulting in an increase of game length.
+Confirmation: The unit test checkSubmarine() passes.
